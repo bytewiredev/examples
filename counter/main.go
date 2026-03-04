@@ -1,4 +1,4 @@
-// Counter example — a minimal CBS app.
+// Counter example — a minimal Bytewire app.
 package main
 
 import (
@@ -21,7 +21,7 @@ func counterApp(s *engine.Session) *dom.Node {
 		dom.Children(
 			dom.H1(
 				dom.Class(style.Classes(style.Text3Xl, style.FontBold, style.TextGray900)),
-				dom.Children(dom.Text("CBS Counter")),
+				dom.Children(dom.Text("Bytewire Counter")),
 			),
 			dom.Div(
 				dom.Class(style.Classes(style.Text2Xl, style.FontMedium)),

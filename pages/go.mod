@@ -15,4 +15,4 @@ require (
 	golang.org/x/text v0.28.0 // indirect
 )
 
-replace github.com/bytewiredev/bytewire => ../../cbs
+replace github.com/bytewiredev/bytewire => ../../bytewire

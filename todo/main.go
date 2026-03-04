@@ -43,7 +43,7 @@ func todoApp(s *engine.Session) *dom.Node {
 		dom.Children(
 			dom.H1(
 				dom.Class(style.Classes(style.Text3Xl, style.FontBold, style.TextGray900)),
-				dom.Children(dom.Text("CBS Todo")),
+				dom.Children(dom.Text("Bytewire Todo")),
 			),
 
 			// Add form

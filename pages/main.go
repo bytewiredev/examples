@@ -1,4 +1,4 @@
-// Pages example — multi-page CBS app with router.
+// Pages example — multi-page Bytewire app with router.
 package main
 
 import (
@@ -49,7 +49,7 @@ func homePage(s *engine.Session) *dom.Node {
 				dom.Class(style.Classes(style.Text3Xl, style.FontBold)),
 				dom.Children(dom.Text("Home")),
 			),
-			dom.P(dom.Children(dom.Text("Welcome to the CBS pages example."))),
+			dom.P(dom.Children(dom.Text("Welcome to the Bytewire pages example."))),
 		),
 	)
 }
@@ -62,7 +62,7 @@ func aboutPage(s *engine.Session) *dom.Node {
 				dom.Class(style.Classes(style.Text3Xl, style.FontBold)),
 				dom.Children(dom.Text("About")),
 			),
-			dom.P(dom.Children(dom.Text("CBS is a server-driven UI framework using binary protocol over WebTransport."))),
+			dom.P(dom.Children(dom.Text("Bytewire is a server-driven UI framework using binary protocol over WebTransport."))),
 		),
 	)
 }
